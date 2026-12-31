@@ -1,2 +1,3 @@
-# Holberton School - Shell
-Shell basics and permissions scripts.
+# holbertonschool-shell
+
+Shell scripting exercises (permissions and I/O redirections and filters).
