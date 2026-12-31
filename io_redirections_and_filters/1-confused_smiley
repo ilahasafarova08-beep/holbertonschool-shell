@@ -1,2 +1,12 @@
 #!/bin/bash
-echo '(Ôo)'
+echo '"(Ôo)'"'"''
+printf '#!/bin/bash\necho '\''"(Ôo)'\''\n' > io_redirections_and_filters/1-confused_smiley
+chmod +x io_redirections_and_filters/1-confused_smiley
+git add io_redirections_and_filters/1-confused_smiley
+git commit -m "Fix output in 1-confused_smiley"
+git push
+cd ~/holbertonschool-shell
+printf '#!/bin/bash\necho "\\"\\"(Ôo)'\\""\n' > io_redirections_and_filters/1-confused_smiley
+cat <<'EOF' > io_redirections_and_filters/1-confused_smiley
+#!/bin/bash
+echo "\"(Ôo)'"
